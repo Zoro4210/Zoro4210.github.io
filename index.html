@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhishek Kumar Rai — Electronics and Electrical Engineering student building embedded systems, robotics, and edge AI for healthcare and autonomous applications.">
+  <title>Abhishek Kumar Rai · Embedded AI & Edge Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c5d4c5'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-size='14' fill='%234a4540'%3EAR%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abhishek Kumar Rai",
+    "email": "abhidavfriends@gmail.com",
+    "telephone": "+91-9609778573",
+    "url": "https://linkedin.com/in/abhishek-rai-b00795267",
+    "jobTitle": "Developer — Embedded AI & Edge Systems",
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "KIIT University, Bhubaneswar"
+    },
+    "knowsAbout": ["Embedded Systems", "Edge AI", "TensorFlow Lite", "ROS", "STM32", "Raspberry Pi", "Biomedical Signal Processing"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#">Abhishek Kumar Rai</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#thread">The thread</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#in-motion">In motion</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#beyond">Beyond</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="hero-inner reveal">
+        <p class="eyebrow">Embedded AI · Robotics · Edge systems</p>
+        <h1 id="hero-heading">I build real-time ML on hardware that leaves the lab.</h1>
+        <p class="hero-lead">
+          I’m an Electronics and Electrical Engineering student at KIIT (CGPA 8.83/10) with hands-on work in wearable sensing, autonomous perception, and end-to-end edge pipelines—from acquisition to inference—on Raspberry Pi, STM32, and ESP32.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-tertiary" href="#overview">Quick overview</a>
+          <a class="btn btn-primary" href="mailto:abhidavfriends@gmail.com">Email me</a>
+          <a class="btn btn-secondary" href="https://linkedin.com/in/abhishek-rai-b00795267" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+        </div>
+        <p class="hero-meta">
+          <span>B.Tech, EEE — KIIT University · Expected May 2027</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="thread" class="section section-pad">
+      <div class="section-inner narrow reveal">
+        <h2>The thread</h2>
+        <div class="prose">
+          <p>
+            I care about systems that have to work in the real world: limited power, noisy sensors, and decisions that can’t wait for the cloud. That’s why most of my work sits at the intersection of embedded hardware, signal processing, and lightweight ML.
+          </p>
+          <p>
+            In healthcare, I’ve turned IMU streams into measurable support for clinicians—building wearable pipelines where filtering, windowing, and inference have to run reliably on a Raspberry Pi. In robotics, I’m pushing the same discipline toward perception and control stacks that split compute intelligently between a Pi-class brain and an STM32-class actuator loop.
+          </p>
+          <p>
+            I’m looking for <strong>internships and early-career roles</strong> in Embedded AI, Autonomous Systems, and IoT product engineering—places where I can own slices of the stack from firmware and drivers to models and deployment.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact" class="section section-pad section-alt">
+      <div class="section-inner reveal">
+        <h2>Proof: impact at work</h2>
+        <p class="section-deck">
+          Developer — <strong>Freezing of Gait (FOG) Detection System</strong>, Ahilaya Biomedicals Pvt. Ltd. · May 2024 – Present
+        </p>
+        <div class="card card-feature">
+          <p class="card-kicker">Wearable sensing · Edge AI · Clinical validation</p>
+          <h3 class="card-title">When someone’s gait changes, the system has to notice—without the cloud.</h3>
+          <div class="prose">
+            <p>
+              Parkinson’s-related freezing of gait is hard to catch consistently. I worked on a wearable IMU-based solution fed by clinical ankle-sensor data, with the goal of reliable detection in the wild—not just in a notebook.
+            </p>
+          </div>
+          <ul class="bullet-list">
+            <li>Designed <strong>CNN-BiLSTM</strong> models with <strong>temporal attention</strong> to handle class imbalance and differences between people—not just averages over a cohort.</li>
+            <li>Stress-tested generalization with <strong>GroupKFold</strong> and <strong>Leave-One-Subject-Out (LOSO)</strong> validation, including evaluation on unseen patients.</li>
+            <li>Shipped an <strong>end-to-end edge pipeline</strong>: sensor acquisition, filtering, windowing, real-time inference, and alert actuation.</li>
+            <li>Optimized <strong>TensorFlow Lite</strong> deployment on <strong>Raspberry Pi</strong> to cut preprocessing and inference latency.</li>
+          </ul>
+          <p class="result-line">
+            In subject-wise validation, recall landed in the <strong>85–95%</strong> range—framed honestly as validation work, not a product claim.
+          </p>
+          <p class="stack-inline">
+            <span class="chip">Raspberry Pi</span>
+            <span class="chip">IMU</span>
+            <span class="chip">TensorFlow / TFLite</span>
+            <span class="chip">Biomedical signal processing</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="in-motion" class="section section-pad">
+      <div class="section-inner reveal">
+        <h2>In motion</h2>
+        <p class="section-deck">Two builds I’m actively pushing toward demos and tighter integration.</p>
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-kicker">In progress</p>
+            <h3>Autonomous EV with ADAS</h3>
+            <ul class="bullet-list">
+              <li>Integrating camera, LiDAR, and ultrasonic sensing for lane tracking and obstacle detection.</li>
+              <li><strong>Split-compute architecture:</strong> perception on Raspberry Pi, low-latency control on STM32.</li>
+              <li>Modular <strong>ROS</strong> nodes for sensor fusion and synchronized multi-sensor data.</li>
+            </ul>
+            <p class="stack-inline">
+              <span class="chip">Raspberry Pi</span>
+              <span class="chip">STM32</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">ROS</span>
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">In progress · CV, audio ML, medical imaging</p>
+            <h3>Multimodal disease screening app</h3>
+            <ul class="bullet-list">
+              <li>Configurable flows: camera, scan image, or voice; user picks modality and supported screening type.</li>
+              <li><strong>Runtime model orchestration:</strong> download only the needed server-hosted model, run inference, unload to save storage.</li>
+              <li>Modality-specific preprocessing and pipelines that return interpretable probability-style scores.</li>
+            </ul>
+            <p class="stack-inline">
+              <span class="chip">Computer vision</span>
+              <span class="chip">Edge / cloud</span>
+              <span class="chip">On-device inference</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section section-pad section-alt">
+      <div class="section-inner reveal">
+        <h2>Capabilities</h2>
+        <p class="section-deck">Grouped the way hiring teams often search—not as one long line of keywords.</p>
+        <div class="cap-grid">
+          <div class="cap-block">
+            <h3>Embedded &amp; sensors</h3>
+            <p>Python, C, Embedded C, Verilog · Raspberry Pi, STM32, ESP32, Arduino, IMU sensors</p>
+          </div>
+          <div class="cap-block">
+            <h3>ML at the edge</h3>
+            <p>TensorFlow Lite, PyTorch, scikit-learn, OpenCV, NumPy, Pandas — training, evaluation, and deployment on constrained devices</p>
+          </div>
+          <div class="cap-block">
+            <h3>Robotics &amp; systems</h3>
+            <p>ROS, Linux, sensor fusion patterns, split-brain compute between application processors and MCUs</p>
+          </div>
+          <div class="cap-block">
+            <h3>Tools</h3>
+            <p>MATLAB, KiCad, Git — schematic through bring-up and iteration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond" class="section section-pad">
+      <div class="section-inner narrow reveal">
+        <h2>Beyond the bench</h2>
+        <ul class="bullet-list highlight-list">
+          <li><strong>KPIT Sparkle 2026 finalist</strong> — Autonomous EV (ADAS) project.</li>
+          <li><strong>Executive Member, IEEE SBC KIIT</strong> — Ran 5+ IoT/ML workshops; mentored 3 project teams.</li>
+          <li><strong>KIIT DU Tech Expo 2024</strong> — Presented CoolTrack, an HVAC energy-optimization prototype.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="overview" class="section section-pad section-alt">
+      <div class="section-inner reveal">
+        <h2>One-minute overview</h2>
+        <p class="section-deck">The quickest way to understand my fit for embedded AI, edge ML, and robotics internships.</p>
+        <div class="overview-grid">
+          <article class="overview-card">
+            <h3>What I build</h3>
+            <p>Real-time ML systems on constrained hardware, from signal acquisition to on-device inference and actuation.</p>
+            <p class="stack-inline">
+              <span class="chip">Raspberry Pi</span>
+              <span class="chip">STM32</span>
+              <span class="chip">TensorFlow Lite</span>
+            </p>
+          </article>
+          <article class="overview-card">
+            <h3>Most relevant impact</h3>
+            <p>Built and validated a wearable FOG detection pipeline using CNN-BiLSTM + attention with subject-wise rigor.</p>
+            <p class="mini-proof"><strong>Outcome:</strong> 85–95% recall range in LOSO-style validation.</p>
+          </article>
+          <article class="overview-card">
+            <h3>Now shipping</h3>
+            <p>Autonomous EV ADAS and multimodal disease screening workflows with modular deployment paths.</p>
+            <ul class="bullet-list compact-list">
+              <li>ROS-based sensing and control integration</li>
+              <li>Dynamic model loading for efficient runtime use</li>
+            </ul>
+          </article>
+          <article class="overview-card">
+            <h3>Role fit</h3>
+            <p>Student engineer ready for internship/early-career work across embedded AI, IoT product engineering, and autonomous systems.</p>
+            <a class="overview-link" href="#contact">View contact and availability</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer section-pad">
+    <div class="section-inner reveal">
+      <h2>Contact</h2>
+      <p class="footer-lead">
+        Open to internships and early-career roles in Embedded AI, autonomous systems, and IoT product engineering.
+      </p>
+      <ul class="contact-list">
+        <li><a href="mailto:abhidavfriends@gmail.com">abhidavfriends@gmail.com</a></li>
+        <li><a href="tel:+919609778573">+91-96097-78573</a></li>
+        <li><a href="https://linkedin.com/in/abhishek-rai-b00795267" rel="noopener noreferrer" target="_blank">linkedin.com/in/abhishek-rai-b00795267</a></li>
+      </ul>
+      <p class="footer-copy">&copy; <span id="year"></span> Abhishek Kumar Rai</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
